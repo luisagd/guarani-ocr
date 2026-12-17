@@ -1,0 +1,13 @@
+models/*.traineddata
+corpus/out/
+corpus/dl/
+.cache/
+data/
+out/
+tesstrain/
+.venv/
+__pycache__/
+*.egg-info/
+models/*.part
+build/
+dist/

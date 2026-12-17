@@ -1,0 +1,71 @@
+# Pinned, openly licensed text sources for the OCR training/eval corpus.
+# build.py downloads each file into corpus/dl/<name>/ and checks its sha256.
+
+[build]
+seed = 20261217
+eval_fraction = 0.05     # share of documents held out for eval (by document hash)
+min_chars = 20
+max_chars = 90
+gtilde_target = 0.10     # minimum share of Guaraní lines with g̃ after augmentation
+gtilde_min_count = 5     # a g̃ word must occur this often in the sources to be used
+
+[build.train]
+gn_special = 9000        # lines with ẽ ĩ ũ ỹ g̃ ý or a puso
+gn_plain = 3000
+es = 4000
+gov = 800
+
+[build.eval]
+gn_special = 300
+gn_plain = 100
+es = 100
+gov = 60
+
+[[source]]
+name = "gnwiki"
+kind = "wikidump"
+lang = "gn"
+url = "https://dumps.wikimedia.org/gnwiki/20261201/gnwiki-20261201-pages-articles.xml.bz2"
+mirrors = ["https://mirror.accum.se/mirror/wikimedia.org/dumps/gnwiki/20261201/gnwiki-20261201-pages-articles.xml.bz2"]
+sha256 = "58d8e38b1c7bc45ae9a1c8ac2b31d0bf8792c9d071d8725e21961d66546773e0"
+license = "CC BY-SA 4.0"
+credit = "Guaraní Wikipedia (gn.wikipedia.org) contributors, dump of 2026-12-01"
+
+[[source]]
+name = "firefox-l10n"
+kind = "git"
+url = "https://github.com/mozilla-l10n/firefox-l10n"
+commit = "635f359d1a235b7dc14e5d898e3d994b947b0d92"
+paths = { gn = "gn", es = "es-AR" }
+license = "MPL-2.0"
+credit = "Mozilla localization communities (gn, es-AR), mozilla-l10n/firefox-l10n"
+
+[[source]]
+name = "ley4251-gn"
+kind = "html"
+lang = "gn"
+doc = "ley4251"
+url = "https://guaraniayvu.org/LanguageLaws/Guarani"
+mirrors = ["https://web.archive.org/web/20260311072038id_/https://guaraniayvu.org/LanguageLaws/Guarani"]
+sha256 = "07e69a400d045178b30071fec8e8e6f383efd7ec480333e0d88b2b588ef916c0"
+license = "Not protected: PY Ley 1328/98 art. 8.2 (official legislative texts and their translations); cite the source"
+credit = "Ley N° 4251/2010 de Lenguas, Guaraní text as published on guaraniayvu.org"
+
+[[source]]
+name = "ley4251-es"
+kind = "html"
+lang = "es"
+doc = "ley4251"
+url = "https://guaraniayvu.org/LanguageLaws"
+sha256 = "a2740e71318f046c3e713710b238fbdc8a5b6eddf09f5b280227160bddc05312"
+license = "Not protected: PY Ley 1328/98 art. 8.2 (official legislative texts); cite the source"
+credit = "Ley N° 4251/2010 de Lenguas, Spanish text as published on guaraniayvu.org"
+
+# Never part of the corpus. Downloaded only so that build.py can drop any line that
+# overlaps the Jojajovai dev/test splits (which include the AmericasNLP gn-es sets).
+[decontam]
+name = "jojajovai"
+url = "https://raw.githubusercontent.com/pln-fing-udelar/jojajovai/d5511aeef0a2d6875422a232437d73560fbc35d8/data/jojajovai_all.csv"
+sha256 = "9edc823f6333a1b88ed31bb60f36ec03774fc7f23e48111b89b64e32848a46cf"
+splits = ["dev", "test"]
+license = "MIT"

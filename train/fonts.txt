@@ -1,0 +1,22 @@
+# Training fonts for text2image: name | file | sha256 | url[#member of archive]
+# Held out for evaluation, never trained on: Caladea, Caladea Bold, DejaVu Serif.
+# Carlito lacks U+0303 and U+A78C; train/patch_fonts.py adds them before rendering.
+
+Carlito | Carlito-Regular.ttf | f6418f708baede9789daef5d458c0f53d2a888af9820e8062934e504fedc6595 | https://raw.githubusercontent.com/google/fonts/214da10a99e5a6d390cb7465c4bd217f4d3f41ce/ofl/carlito/Carlito-Regular.ttf
+Carlito Bold | Carlito-Bold.ttf | bb5d20f79b82599ec72983597437373a80f2d2085fa91fc144fd74e876a594db | https://raw.githubusercontent.com/google/fonts/214da10a99e5a6d390cb7465c4bd217f4d3f41ce/ofl/carlito/Carlito-Bold.ttf
+Carlito Italic | Carlito-Italic.ttf | 0b019225e58d702bfedcbd35c21696769f8ee115cb6343f84c2f240312450d1c | https://raw.githubusercontent.com/google/fonts/214da10a99e5a6d390cb7465c4bd217f4d3f41ce/ofl/carlito/Carlito-Italic.ttf
+
+Noto Sans | NotoSans-Regular.ttf | 478c558ea716033cd60c03438f628dfa75694dcf6b5f6d505a2f05fd2b4f3823 | https://raw.githubusercontent.com/notofonts/notofonts.github.io/9e4a4c7c7d739771b1002f1cbedabcc18cdd913d/fonts/NotoSans/hinted/ttf/NotoSans-Regular.ttf
+Noto Sans Bold | NotoSans-Bold.ttf | 1df075a380fc7cb898acf64c1f7b3b4dd780de3caa860178bf929de35817a913 | https://raw.githubusercontent.com/notofonts/notofonts.github.io/9e4a4c7c7d739771b1002f1cbedabcc18cdd913d/fonts/NotoSans/hinted/ttf/NotoSans-Bold.ttf
+Noto Serif | NotoSerif-Regular.ttf | 19e72cd8d595fae5bd74a5206f5d938512e1183d4fed7abb1ec1be1d7efa5f88 | https://raw.githubusercontent.com/notofonts/notofonts.github.io/9e4a4c7c7d739771b1002f1cbedabcc18cdd913d/fonts/NotoSerif/hinted/ttf/NotoSerif-Regular.ttf
+Noto Serif Italic | NotoSerif-Italic.ttf | 749e80e313ef711f9373c6cce17c72297ef05490b3dcda7967d1d5d90bf1183f | https://raw.githubusercontent.com/notofonts/notofonts.github.io/9e4a4c7c7d739771b1002f1cbedabcc18cdd913d/fonts/NotoSerif/hinted/ttf/NotoSerif-Italic.ttf
+
+Liberation Sans | LiberationSans-Regular.ttf | 76d04c18ea243f426b7de1f3ad208e927008f961dc5945e5aad352d0dfde8ee8 | https://github.com/liberationfonts/liberation-fonts/files/7261482/liberation-fonts-ttf-2.1.5.tar.gz#liberation-fonts-ttf-2.1.5/LiberationSans-Regular.ttf
+Liberation Sans Bold | LiberationSans-Bold.ttf | 788abee4c806d660e8aee46689dd8540cd4bb98da03dcc9d171ce3efd99a9173 | https://github.com/liberationfonts/liberation-fonts/files/7261482/liberation-fonts-ttf-2.1.5.tar.gz#liberation-fonts-ttf-2.1.5/LiberationSans-Bold.ttf
+Liberation Sans Italic | LiberationSans-Italic.ttf | e5bae5c4cde31f22142753855f4f8fb86da6ff39955ed3c0a11248b0d16948b0 | https://github.com/liberationfonts/liberation-fonts/files/7261482/liberation-fonts-ttf-2.1.5.tar.gz#liberation-fonts-ttf-2.1.5/LiberationSans-Italic.ttf
+Liberation Serif | LiberationSerif-Regular.ttf | 058ea80864aef09a23f45cbec2bb5400bc3dfbdea01c3f10538a21fcb497fb74 | https://github.com/liberationfonts/liberation-fonts/files/7261482/liberation-fonts-ttf-2.1.5.tar.gz#liberation-fonts-ttf-2.1.5/LiberationSerif-Regular.ttf
+Liberation Serif Bold | LiberationSerif-Bold.ttf | d754ba427cfe0bca54ae052384baa8f842da5bd6550ad4da024ac441e7a7d5ce | https://github.com/liberationfonts/liberation-fonts/files/7261482/liberation-fonts-ttf-2.1.5.tar.gz#liberation-fonts-ttf-2.1.5/LiberationSerif-Bold.ttf
+Liberation Serif Italic | LiberationSerif-Italic.ttf | 0e3dea9f8d613e006ccfa62201f33e265d19167bd0907725c3e145368b04fc2e | https://github.com/liberationfonts/liberation-fonts/files/7261482/liberation-fonts-ttf-2.1.5.tar.gz#liberation-fonts-ttf-2.1.5/LiberationSerif-Italic.ttf
+
+DejaVu Sans | DejaVuSans.ttf | 7da195a74c55bef988d0d48f9508bd5d849425c1770dba5d7bfc6ce9ed848954 | https://github.com/dejavu-fonts/dejavu-fonts/releases/download/version_2_37/dejavu-fonts-ttf-2.37.tar.bz2#dejavu-fonts-ttf-2.37/ttf/DejaVuSans.ttf
+DejaVu Sans Bold | DejaVuSans-Bold.ttf | e6476c1b80502924294eed40894c5b18e06c181444ca953e5334262df9c27724 | https://github.com/dejavu-fonts/dejavu-fonts/releases/download/version_2_37/dejavu-fonts-ttf-2.37.tar.bz2#dejavu-fonts-ttf-2.37/ttf/DejaVuSans-Bold.ttf

@@ -1,0 +1,48 @@
+guarani-ocr
+Copyright 2026 The guarani-ocr authors. Licensed under the Apache License 2.0.
+
+This project uses or downloads the third-party material below. Nothing listed
+here is stored in this repository unless noted; the scripts fetch pinned
+versions and check their sha256.
+
+Model
+  models/grn.traineddata (release asset) is fine-tuned from
+  tesseract-ocr/tessdata_best script/Vietnamese.traineddata
+  (commit e12c65a915945e4c28e237a9b52bc4a8f39a0cec), Apache License 2.0.
+
+Training tools
+  tesseract-ocr/tesstrain (commit 405346a3a67d8e4e049341d1da6a4b752e0b8351),
+  Apache License 2.0. train/lstm.train is copied from Tesseract
+  (tessdata/configs/lstm.train), Apache License 2.0.
+
+Fonts (rendering only; listed in train/fonts.txt)
+  Carlito         google/fonts@214da10a, SIL Open Font License 1.1
+  Noto Sans/Serif notofonts/notofonts.github.io@9e4a4c7c, SIL Open Font License 1.1
+  Liberation 2.1.5 liberationfonts/liberation-fonts, SIL Open Font License 1.1
+  DejaVu 2.37     dejavu-fonts/dejavu-fonts, Bitstream Vera / DejaVu licence (permissive)
+  train/patch_fonts.py adds U+0303 and U+A78C to a local copy of Carlito at build
+  time; the modified font is not distributed.
+  Held out for bench/synth: Caladea (OFL 1.1), DejaVu Serif (as DejaVu above).
+
+Wordlist (post-correction only)
+  LibreOffice/dictionaries gug spelling dictionary (gug.dic, gug.aff) by
+  LibreGuaraní, commit 79195b017e6d70151337856c59e7d13d311d6630; see the licence
+  terms in that directory. Downloaded by `make dict`, not redistributed.
+
+Corpus
+  Training text for the Guaraní model was built from:
+  - Guaraní Wikipedia (gn.wikipedia.org), dump of 2026-12-01, by its contributors. CC BY-SA 4.0.
+    https://dumps.wikimedia.org/gnwiki/20261201/
+    https://creativecommons.org/licenses/by-sa/4.0/
+  - Mozilla Firefox localizations (gn, es-AR), mozilla-l10n/firefox-l10n at 635f359d1a235b7dc14e5d898e3d994b947b0d92. MPL-2.0.
+    https://github.com/mozilla-l10n/firefox-l10n
+    https://mozilla.org/MPL/2.0/
+  - Ley N° 4251/2010 de Lenguas (Paraguay), Spanish and Guaraní texts as published on guaraniayvu.org.
+    Official legislative text and translation, not subject to copyright under Ley 1328/98 art. 8.2. Source: https://guaraniayvu.org/LanguageLaws
+  The text is built by corpus/build.py and is not stored in this repository.
+  Details and caveats: corpus/SOURCES.md.
+
+Benchmark
+  bench/ogp: line images and ground truth from the Paraguay Open Government
+  Action Plan 2016-2018 (Guaraní edition), an official text of the Paraguayan
+  State, not subject to copyright under Ley 1328/98 art. 8.2. See bench/README.md.
